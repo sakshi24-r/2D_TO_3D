@@ -1,0 +1,4 @@
+html,body,#root{height:100%;margin:0}
+body{font-family:Inter,Arial,Helvetica,sans-serif}
+.container{display:flex;gap:16px;padding:16px}
+.panel{flex:1;min-height:60vh;border:1px solid #eee;padding:12px;border-radius:6px}

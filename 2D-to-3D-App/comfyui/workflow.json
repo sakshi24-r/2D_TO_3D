@@ -1,0 +1,4 @@
+{
+  "workflow": "2d_to_3d_workflow",
+  "notes": "Placeholder workflow descriptor. Replace with your ComfyUI workflow JSON that uses Hunyuan 3D or TripoSR to convert images to 3D models. The `ai/comfyui_runner.py` posts {\"image_path\":..., \"output_path\":...} to the ComfyUI API endpoint."
+}
